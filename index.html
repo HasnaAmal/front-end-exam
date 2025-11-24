@@ -1,0 +1,255 @@
+
+      
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        h1 {
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <header>
+            <div class="bg-[#0E1422] text-white flex justify-center items-center gap-3 py-2">
+                <p>Get 25% OFF on your first order.</p>
+                <span>Order Now</span>
+            </div>
+            <nav class="flex justify-between items-center p-6">
+                <div class="flex justify-center items-center gap-3">
+                    <img src="./images/Logomark (2).png">
+                    <h1 class="font-bold">Ecommerce</h1>
+                </div>
+                <ul class="flex justify-center gap-8 items-center text-sm font-medium text-[#5C5F6A]">
+                    <li><a class="">Home</a></li>
+                    <li class="flex gap-2 justify-center items-center"><a class="">Categories</a><img src="./images/Chevron Down.png"></li>
+                    <li><a class="">About</a></li>
+                    <li><a class="">Contact</a></li>
+                </ul>
+                <div class="flex justify-center items-center gap-6">
+                    <div class="flex items-center gap-2 border border-[#E4E4E4] rounded-md px-3 py-2">
+                        <img src="./images/Search.png">
+                        <input class="border-none outline-none text-xs" type="text" placeholder="Search products">
+                    </div>
+                    <img src="./images/Icon.png">
+                    <img src="./images/User.png">
+                </div>
+            </nav>
+        </header>
+
+        <div class="p-6 bg-[#F5F5F5]">
+            <div class="py-6 flex gap-4 flex-col">
+                <h2 class="text-[#0E1422] text-xl font-700">Cart</h2>
+                <div class="flex gap-3">
+                    <span class="text-[#5C5F6A] text-sm">Ecommerce</span> 
+                    <img src="./images/Chevron Down.png" class="-rotate-90"> 
+                    <span class="text-sm">Cart</span>
+                </div>
+            </div>
+        </div>
+
+        <main>
+            <section class="flex justify-center gap-36  items-start p-6">
+                <div class="w-2/3">
+                    <h3>Your cart</h3>
+                    <hr>
+
+                    <!-- PRODUCT 1 -->
+                    <div class="cart-item flex justify-between items-center gap-8 p-6">
+                        <img src="./images/Image.png">
+                        <div>
+                            <h4>Raw Black T-Shirt Lineup</h4>
+                            <div>Color: <span></span> - Size: M</div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <h4 class="item-price">$75.00</h4>
+                            <div class="flex items-center gap-3 border border-[#E4E4E4] rounded px-3 py-2">
+                                <button type="button" class="qty-decrease">-</button>
+                                <span class="item-qty">1</span>
+                                <button type="button" class="qty-increase">+</button>
+                            </div>
+                            <div class="remove-item bg-[#E4E4E4] rounded px-3 py-2 cursor-pointer">X</div>
+                        </div>
+                    </div>
+
+                    <!-- PRODUCT 2 -->
+                    <div class="cart-item flex justify-between items-center gap-8 p-6">
+                        <img src="./images/Image (2).png">
+                        <div>
+                            <h4>Raw Black T-Shirt Lineup</h4>
+                            <div>Color: <span class="py-2 rounded-xl bg-[#A8B2FF]"></span> - Size: M</div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <h4 class="item-price">$22.00</h4>
+                            <div class="flex items-center gap-3 border border-[#E4E4E4] rounded px-3 py-2">
+                                <button type="button" class="qty-decrease">-</button>
+                                <span class="item-qty">1</span>
+                                <button type="button" class="qty-increase">+</button>
+                            </div>
+                            <div class="remove-item bg-[#E4E4E4] rounded px-3 py-2 cursor-pointer">X</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-1/3 p-8 border border-[#E4E4E4] rounded-md">
+                    <h4>Order Summary</h4>
+
+                    <div class="flex justify-between py-3">
+                        <span>Subtotal</span>
+                        <span id="subtotal">$90.00</span>
+                    </div>
+
+                    <div class="flex justify-between py-3">
+                        <span>Shipping</span>
+                        <span id="shipping">Free</span>
+                    </div>
+
+                    <div class="flex justify-between py-3">
+                        <span>Tax</span>
+                        <span id="tax">$0.00</span>
+                    </div>
+
+                    <div class="flex justify-between py-3 font-bold border-t border-[#E4E4E4] mt-3">
+                        <span>Total</span>
+                        <span id="total">$0.00</span>
+                    </div>
+
+                    <button class="w-full bg-[#0E1422] text-white py-3 rounded-md mt-4">Proceed to Checkout</button>
+                    <a href="#" class="text-sm flex justify-center items-center gap-2 mt-4 underline">
+                        Continue Shopping
+                    </a>
+                </div>
+            </section>
+        </main>
+
+         <footer class="bg-[#f6f6f6] text-[#5C5F6A] flex flex-col gap-24 p-6 py-10">
+            <div class="  flex flex-col md:flex-row md:items-start md:justify-between gap-8">
+                <!-- Left: Logo + phrase + social -->
+                <div class="md:w-1/4 flex-shrink-0">
+                    <div class="flex items-center gap-3">
+                        <img src="./images/Logomark.png" class="h-8" alt="logo">
+                        <h1 class="font-bold text-lg">Ecommerce</h1>
+                    </div>
+                    <p class="text-sm text-[#9DA2A8] mt-3">DevCut is a YouTube channel for practical project-based learning.</p>
+                    <div class="flex gap-6 mt-4">
+                        <img src="./images/Github.png">
+                        <img src="./images/Instagram.png">
+
+                        <img src="./images/Youtube.png">
+
+                    </div>
+                </div>
+
+                <!-- Middle: three columns (Support, Company, Shop) -->
+                <div class="flex-1 grid grid-cols-1 sm:grid-cols-3 gap-8">
+                    <div>
+                        <h4 class="font-semibold mb-3">Support</h4>
+                        <ul class="space-y-4 text-sm">
+                            <li><a class="text-[#5C5F6A] hover:text-black" href="#">FAQ</a></li>
+                            <li><a class="text-[#5C5F6A] hover:text-black" href="#">Terms of use</a></li>
+                            <li><a class="text-[#5C5F6A] hover:text-black" href="#">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-3">Company</h4>
+                        <ul class="space-y-4 text-sm">
+                            <li><a class="text-[#5C5F6A] hover:text-black" href="#">About</a></li>
+                            <li><a class="text-[#5C5F6A] hover:text-black" href="#">Contact</a></li>
+                            <li><a class="text-[#5C5F6A] hover:text-black" href="#">Careers</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-3">Shop</h4>
+                        <ul class="space-y-4 text-sm">
+                            <li><a class="text-[#5C5F6A] hover:text-black" href="#">My Account</a></li>
+                            <li><a class="text-[#5C5F6A] hover:text-black" href="#">Checkout</a></li>
+                            <li><a class="text-[#5C5F6A] hover:text-black" href="#">Cart</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Right: payment logos -->
+                <div class="md:w-1/4 flex-shrink-0 flex flex-col items-end">
+                    <h4 class="font-semibold mb-3">ACCEPTED PAYMENTS</h4>
+                    <div class="flex gap-3 items-center">
+                        <img src="./images/Vector.png">
+                        <img src="./images/Amex.png">
+                        <img src="./images/Visa.png">
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-[#E4E4E4]">
+                <div class="  text-sm text-center text-[#5C5F6A]">
+                    © 2023 Ecommerce. All rights reserved.
+                </div>
+            </div>
+        </footer>
+         
+
+        <script>
+function updateCart() {
+    const items = [...document.querySelectorAll(".cart-item")];
+
+    let subtotal = 0;
+
+    items.forEach(item => {
+        const priceText = item.querySelector(".item-price").textContent.replace(/[^0-9.]/g, "");
+        const price = parseFloat(priceText);
+        const qty = parseInt(item.querySelector(".item-qty").textContent);
+        subtotal += price * qty;
+    });
+
+    // TAX = $1.50 PER PRODUCT ITEM
+    let tax = items.length * 1.50;
+
+    const total = subtotal + tax;
+
+    document.getElementById("subtotal").textContent = "$" + subtotal.toFixed(2);
+    document.getElementById("tax").textContent = "$" + tax.toFixed(2);
+    document.getElementById("total").textContent = "$" + total.toFixed(2);
+}
+
+// Quantity / Remove Buttons
+document.addEventListener("click", (e) => {
+    if (e.target.classList.contains("qty-increase")) {
+        const qty = e.target.closest(".cart-item").querySelector(".item-qty");
+        qty.textContent = parseInt(qty.textContent) + 1;
+        updateCart();
+    }
+
+    if (e.target.classList.contains("qty-decrease")) {
+        const qty = e.target.closest(".cart-item").querySelector(".item-qty");
+        const current = parseInt(qty.textContent);
+        if (current > 1) qty.textContent = current - 1;
+        updateCart();
+    }
+
+    if (e.target.classList.contains("remove-item")) {
+        e.target.closest(".cart-item").remove();
+        updateCart();
+    }
+});
+
+document.addEventListener("DOMContentLoaded", updateCart);
+        </script>
+    </div>
+</body>
+
+</html>
